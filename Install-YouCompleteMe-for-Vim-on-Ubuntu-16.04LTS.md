@@ -65,7 +65,8 @@ $ cd YouCompleteMe && git submodule update --init --recursive
 $ cd ~/workspace/.vim
 $ wget  https://raw.githubusercontent.com/rasendubi/dotfiles/master/.vim/.ycm_extra_conf.py
 
-## Add following lines to your .vimrc:
+## Add following lines to your .vimrc
+```
 " YouCompleteMe
 execute pathogen#infect('~/workspace/.vim/bundle/{}')
 filetype plugin indent on
@@ -73,4 +74,5 @@ syntax on
 set g:ycm_global_ycm_extra_conf = "~/workspace/.vim/.ycm_extra_conf.py"
 :set backspace=indent,eol,start
 " ~YouCompleteMe
+```
 # Show the result
