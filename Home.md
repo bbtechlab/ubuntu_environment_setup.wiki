@@ -1,1 +1,7 @@
-Welcome to the ubuntu_environment_setup wiki!
+Welcome to the Linux Machine for Development Environment
+wiki!
+# VIM
+* [Install YouCompleteMe for Vim on Ubuntu 16.04LTS](https://github.com/bbtechlab/ubuntu_environment_setup/blob/master/YouCompleteMe.md)
+# TFTP, NFS
+# SAMBA
+# SW Version Control: SVN & GIT
