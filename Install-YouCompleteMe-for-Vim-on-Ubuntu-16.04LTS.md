@@ -126,8 +126,9 @@ $ wget  https://raw.githubusercontent.com/rasendubi/dotfiles/master/.vim/.ycm_ex
 execute pathogen#infect('~/workspace/.vim/bundle/{}')
 filetype plugin indent on
 syntax on
-set g:ycm_global_ycm_extra_conf = "~/workspace/.vim/.ycm_extra_conf.py"
+let g:ycm_global_ycm_extra_conf = "~/workspace/.vim/.ycm_extra_conf.py"
 :set backspace=indent,eol,start
 " ~YouCompleteMe
 ```
 # Show the result
+
