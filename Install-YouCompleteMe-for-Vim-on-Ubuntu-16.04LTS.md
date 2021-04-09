@@ -10,6 +10,8 @@ To fix those issues, I chose [YouCompleteMe](https://github.com/ycm-core/YouComp
 bamboo@bbtechlab:~/workspace/study$ uname -a
 Linux bbtechlab 4.15.0-136-generic #140~16.04.1-Ubuntu SMP Wed Feb 3 18:51:03 UTC 2021 x86_64 x86_64 x86_64 GNU/Linux
 ```
+* sudo apt-get install vim cmake
+
 ## Install Pathogen
 ```
 $ mkdir -p ~/.vim/autoload ~/.vim/bundle && \
@@ -112,6 +114,7 @@ $ mkdir -p ~/workspace/.vim/bundle
 $ cd  ~/workspace/.vim/bundle
 $ git clone https://github.com/Valloric/YouCompleteMe.git
 $ cd YouCompleteMe && git submodule update --init --recursive
+$ python3.6 install.py --clangd-completer
 ```
 ## Prepare .ycm_extra_conf.py 
 $ cd ~/workspace/.vim
