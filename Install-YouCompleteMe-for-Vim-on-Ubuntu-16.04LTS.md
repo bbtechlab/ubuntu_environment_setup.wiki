@@ -17,18 +17,24 @@ $ curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
 ```
 ## Install python3.6 && gcc-8
 ```
-$ sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y
-$ sudo add-apt-repository ppa:deadsnakes/ppa
-$ sudo apt-get update -y && \
-sudo apt-get upgrade -y && \
+$ sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && \
+sudo add-apt-repository ppa:deadsnakes/ppa && sudo apt-get update -y
+$ sudo apt-get upgrade -y && \
 sudo apt-get dist-upgrade -y && \
 sudo apt-get install build-essential software-properties-common -y && \
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && \
 sudo apt-get update -y && \
 sudo apt-get install gcc-9 g++-9 -y && \
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-9 && \
-sudo update-alternatives --config gcc
-$ sudo apt install python3.6-dev
+sudo update-alternatives --config gcc \
+sudo apt-get install python3.6-dev
+$ python3.6 --version
+Python 3.6.13
+$ gcc --version
+gcc (Ubuntu 9.3.0-23ubuntu1~16.04) 9.3.0
+Copyright (C) 2019 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. 
 ```
 ## Upgrade Vim 8.3 or higher
 ```
