@@ -39,7 +39,7 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ## Upgrade Vim 8.3 or higher
 ```
 $ sudo apt-get remove --purge vim vim-runtime vim-gnome vim-tiny vim-common vim-gui-common
-$ sudo rm -rf /usr/local/share/vim && sudo rm /usr/bin/vim
+$ sudo rm -rf /usr/local/share/vim && sudo rm -rf /usr/bin/vim
 $ git clone https://github.com/vim/vim.git
 $ cd vim/src 
 $ export PREFIX='/usr/local'
@@ -55,9 +55,55 @@ $ ./configure --with-features=huge \
 --with-python3-command=python3.6 \
 --enable-cscope \
 -prefix=$PREFIX
-$ make WITHOUT_X11=yes
+$ make
 $ sudo make install
-$ sudo cp -r vim /usr/bin
+```
+```
+$ vim --version
+VIM - Vi IMproved 8.2 (2019 Dec 12, compiled Apr  9 2021 09:17:24)
+Included patches: 1-2739
+Compiled by bamboo@bbtechlab
+Huge version without GUI.  Features included (+) or not (-):
++acl               -farsi             +mouse_sgr         +tag_binary
++arabic            +file_in_path      -mouse_sysmouse    -tag_old_static
++autocmd           +find_in_path      +mouse_urxvt       -tag_any_white
++autochdir         +float             +mouse_xterm       -tcl
+-autoservername    +folding           +multi_byte        +termguicolors
+-balloon_eval      -footer            +multi_lang        +terminal
++balloon_eval_term +fork()            -mzscheme          +terminfo
+-browse            +gettext           +netbeans_intg     +termresponse
+++builtin_terms    -hangul_input      +num64             +textobjects
++byte_offset       +iconv             +packages          +textprop
++channel           +insert_expand     +path_extra        +timers
++cindent           +ipv6              -perl              +title
+-clientserver      +job               +persistent_undo   -toolbar
+-clipboard         +jumplist          +popupwin          +user_commands
++cmdline_compl     +keymap            +postscript        +vartabs
++cmdline_hist      +lambda            +printer           +vertsplit
++cmdline_info      +langmap           +profile           +virtualedit
++comments          +libcall           -python            +visual
++conceal           +linebreak         +python3           +visualextra
++cryptv            +lispindent        +quickfix          +viminfo
++cscope            +listcmds          +reltime           +vreplace
++cursorbind        +localmap          +rightleft         +wildignore
++cursorshape       -lua               -ruby              +wildmenu
++dialog_con        +menu              +scrollbind        +windows
++diff              +mksession         +signs             +writebackup
++digraphs          +modify_fname      +smartindent       -X11
+-dnd               +mouse             -sound             -xfontset
+-ebcdic            -mouseshape        +spell             -xim
++emacs_tags        +mouse_dec         +startuptime       -xpm
++eval              -mouse_gpm         +statusline        -xsmp
++ex_extra          -mouse_jsbterm     -sun_workshop      -xterm_clipboard
++extra_search      +mouse_netterm     +syntax            -xterm_save
+   system vimrc file: "$VIM/vimrc"
+     user vimrc file: "$HOME/.vimrc"
+ 2nd user vimrc file: "~/.vim/vimrc"
+      user exrc file: "$HOME/.exrc"
+       defaults file: "$VIMRUNTIME/defaults.vim"
+  fall-back for $VIM: "/usr/local/share/vim"
+Compilation: gcc -c -I. -Iproto -DHAVE_CONFIG_H -g -O2 -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=1 
+Linking: gcc -L/usr/local/lib -Wl,--as-needed -o vim -lm -ltinfo -ldl -L/usr/lib/python3.6/config-3.6m-x86_64-linux-gnu -lpython3.6m -lpthread -ldl -lutil -lm 
 ```
 # Download & Install YouCompleteMe for VIM
 ## Download & Install YouCompleteMe
